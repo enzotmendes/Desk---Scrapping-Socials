@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+__pycache__/
+*.pyc
+nhub_pipeline.log
+.venv/
+dist/
+.tools/
+test-results/
